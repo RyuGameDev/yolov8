@@ -1,0 +1,140 @@
+PRAKTIK ROBOT BNU  |  01 Gestur tangan, 02 Suit, 03 Arah kepala
+================================================================
+
+Satu robot cukup diisi satu kali selama programnya masih sama.
+Ketiga folder memuat salinan Robot/Robot.ino yang identik.
+Webcam dan YOLO berjalan di laptop. Kabel USB tetap terhubung selama demo.
+ESP32 menerima perintah berupa angka melalui serial 115200 baud.
+
+A. SEBELUM KE LAB
+
+1. Siapkan salah satu cara menjalankan proyek di laptop berwebcam.
+
+   Dari GitHub
+   Buka README.md dan ikuti langkah instalasi. Di folder proyek,
+   jalankan simulasi dengan Python yang sudah dipasangi dependensi.
+
+     python demo.py --model model/best.onnx
+
+   Jika mengikuti instalasi .venv di README utama, gunakan perintah ini.
+
+     .\jalankan.cmd demo.py --model model/best.onnx
+
+   Dari paket demo Windows v3
+   Ekstrak seluruh Demo-Robotika-Windows-x64-v3.zip. Biarkan runtime
+   dan ketiga folder proyek berdampingan. Di folder proyek, klik
+   MULAI.cmd. Pilih 1 untuk simulasi webcam atau 2 untuk uji foto.
+
+2. Periksa label dan arah gerak di simulasi. Tekan Q untuk keluar.
+   Kedua cara memakai langkah upload yang sama di bagian B.
+3. Instal Arduino IDE dari https://www.arduino.cc/en/software/
+   Di File > Preferences, tambahkan baris berikut ke Additional Boards
+   Manager URLs. Pertahankan URL lain yang sudah ada.
+
+   https://espressif.github.io/arduino-esp32/package_esp32_index.json
+
+4. Di Boards Manager cari "esp32 by Espressif Systems". Pilih versi
+   2.0.17 dan klik Install. Angka ini versi paket ESP32. Sketsa dosen
+   memakai ledcSetup dan ledcAttachPin yang dihapus pada versi 3.0.
+
+B. UPLOAD SATU KALI KE ESP32 ROBOT
+
+1. Letakkan robot di dudukan kokoh sehingga roda bebas dari meja.
+   Siapkan pemutus daya dan matikan suplai motor saat upload.
+   Tutup program Python yang memakai port. Sambungkan USB data ke
+   board ESP32 di robot. Pastikan board yang akan ditulis benar.
+2. Di Arduino IDE buka Robot/Robot.ino dari folder proyek yang sedang
+   dipakai. Sketsa di folder 01, 02 dan 03 sama. Cukup buka satu.
+3. Pilih Tools > Board sesuai model yang tertulis pada board. Untuk
+   ESP32 klasik dengan modul ESP32-WROOM-32, jika model spesifik
+   tidak terdaftar, pilihan generiknya adalah ESP32 Dev Module.
+   Bila label berbeda atau tidak terlihat, cek pilihan board dengan
+   asisten lab sebelum upload.
+4. Di Tools > Port, pilih COM yang muncul ketika board tersambung.
+   Catat nomor COM ini. Nomor port bisa berbeda di setiap laptop.
+5. Klik Verify (centang), lalu Upload (panah kanan). Upload menimpa
+   program sebelumnya pada board itu. Tunggu sampai berhasil.
+
+C. CEK KOMUNIKASI SEBELUM MENGGERAKKAN RODA
+
+Cara singkat di Arduino IDE
+  Buka Serial Monitor, pilih 115200 baud dan No line ending.
+  Tunggu board siap, kirim angka 0. Tunggu teks "Robot Berhenti !!!".
+  Tutup Serial Monitor dan Serial Plotter agar port bebas untuk Python.
+  Hindari mengirim kode gerak secara manual. Sketsa terus mempertahankan
+  keadaan motor terakhir sampai ada perintah lain.
+
+Tes Python sesuai urutan praktik
+  Tutup Serial Monitor. Dari folder proyek, buka PowerShell. Perintah
+  berikut memakai Python dengan pySerial yang sudah terpasang. Jika
+  mengikuti README utama dengan .venv, ganti kata pertama "python"
+  dengan ".\jalankan.cmd". Untuk paket demo v3, ganti kata pertama
+  dengan "..\runtime\python.exe". Ketik nama COM robot saat diminta.
+  Program hanya mengirim angka 0.
+
+  python -c "import serial,time; s=serial.Serial(input('COM robot > ').strip().upper(),115200,timeout=2,write_timeout=1); time.sleep(2); s.reset_input_buffer(); s.write(b'0'); print(s.read_until(b'Robot Berhenti !!!',256).decode(errors='replace')); s.close()"
+
+  Tunggu teks "Robot Berhenti !!!". Jika kosong atau muncul error,
+  periksa COM, kabel data dan firmware sebelum melanjutkan. Balasan
+  menguji komunikasi dengan board. Tetap periksa roda secara langsung.
+
+D. JALANKAN SATU PROYEK DENGAN ROBOT
+
+1. Setelah uji kamera dan serial, pastikan roda tetap terangkat.
+   Pastikan area bebas lalu nyalakan suplai motor sesuai petunjuk lab.
+2. Buka hanya satu program pada port robot. Pastikan status awal
+   TERKUNCI dan periksa label serta target sebelum mengaktifkannya.
+
+   Dari GitHub, pilih satu perintah sesuai instalasi di bagian A.
+   Jalankan dari folder proyek dan ganti COM5 dengan port dari bagian B.
+
+     python demo.py --model model/best.onnx --port COM5
+
+   Dengan .venv sesuai README utama, gunakan perintah berikut.
+
+     .\jalankan.cmd demo.py --model model/best.onnx --port COM5
+
+   Dari paket demo v3, buka MULAI.cmd, pilih 4, ketik nama COM robot
+   lalu tekan Enter. Pilihan 4 di jalankan.cmd justru menutup menu.
+
+3. Klik jendela kamera, tekan Spasi untuk mengaktifkan. Tunjukkan
+   satu pose stabil selama sedikitnya tiga frame pada skor 65% ke atas.
+   Satu perintah gerak berlangsung sekitar 0,25 detik lalu program
+   mengirim 0. Bila label keliru, biarkan terkunci.
+
+   01 Gestur tangan
+      Jempol atas = maju. Jempol bawah = mundur. Left/Right = belok.
+      Telapak = berhenti. Turunkan tangan tiga frame sebelum mengulang.
+   02 Batu gunting kertas
+      Batu = maju. Gunting = kiri. Kertas = berhenti.
+      Turunkan tangan tiga frame sebelum mengulang.
+   03 Arah kepala
+      Hadap lurus sampai "Siap" sebelum setiap perintah.
+      Atas = maju. Bawah = mundur. Kiri/kanan = belok. Lurus = berhenti.
+
+4. Untuk berganti proyek, bila AKTIF tekan Spasi sampai TERKUNCI.
+   Tekan Q dan tunggu jendela tertutup. Ulangi langkah D dari folder
+   berikutnya dengan COM yang sama. Biarkan USB tetap tersambung.
+   Jika ganti laptop, cek ulang COM. Jika ganti robot, cek firmware.
+5. Setelah selesai, kunci, keluar, pastikan roda diam dan matikan
+   suplai motor sebelum melepas kabel. Jika motor bergerak tak terkendali,
+   putus daya motor. Firmware bawaan tidak punya penghenti otomatis
+   saat data USB terputus.
+
+E. PEMECAHAN MASALAH
+
+- ledcSetup/ledcAttachPin tidak dikenali. Cek paket esp32 versi 2.0.17
+  dan pastikan board yang dipilih benar.
+- COM tidak muncul. Cek kabel USB data, port USB dan Device Manager
+  bagian Ports (COM & LPT). Cek driver sesuai chip USB pada board.
+- Access denied atau port busy. Tutup Serial Monitor, Serial Plotter,
+  dan program Python lain yang memakai COM yang sama.
+- Robot belum bergerak. Periksa balasan STOP, suplai motor, status AKTIF,
+  skor model, syarat tiga frame dan pose awal proyek yang dipilih.
+
+RUJUKAN
+https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html
+https://docs.espressif.com/projects/arduino-esp32/en/latest/migration_guides/2.x_to_3.0.html
+https://github.com/espressif/arduino-esp32/releases/tag/2.0.17
+https://support.arduino.cc/hc/en-us/articles/4733418441116-Upload-a-sketch-in-Arduino-IDE
+https://github.com/RyuGameDev/yolov8

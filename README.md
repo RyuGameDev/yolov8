@@ -38,6 +38,10 @@ Untuk satu foto lokal, jalankan `python demo.py --model model/best.onnx --gambar
 
 ## Uji robot BNU
 
+Untuk menyiapkan ESP32 dan menguji koneksi USB, buka panduan sesuai proyek. Ketiga folder memakai sketsa yang sama. Cukup unggah sekali selama robot dan programnya tetap sama.
+
+[01 · Gestur tangan](01-gestur-tangan/Panduan-Upload-Robot.txt) · [02 · Batu gunting kertas](02-batu-gunting-kertas/Panduan-Upload-Robot.txt) · [03 · Arah kepala](03-arah-kepala/Panduan-Upload-Robot.txt)
+
 1. Uji semua pose dalam simulasi. Pilih satu pengguna di depan kamera. Satu dari beberapa orang masih bisa terlewat oleh model.
 2. Pastikan firmware sesuai dengan `Robot/Robot.ino`. Periksa port USB, tutup Serial Monitor dan ganjal sasis agar roda bebas berputar. Siapkan pemutus daya.
 3. Masukkan port sebenarnya pada `python demo.py --model model/best.onnx --port COM5`. Komunikasi serial berjalan pada 115200 baud. Status awal **TERKUNCI**.

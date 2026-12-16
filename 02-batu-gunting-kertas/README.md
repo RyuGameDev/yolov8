@@ -8,6 +8,10 @@ Tunjukkan satu pose ke webcam dan turunkan tangan setelah setiap perintah.
 | Dua jari membentuk V | scissors | Belok kiri |
 | Telapak terbuka | paper | Berhenti |
 
+## Upload ke robot
+
+Buka [panduan upload robot](Panduan-Upload-Robot.txt) untuk memilih board ESP32, mengunggah [Robot.ino](Robot/Robot.ino), dan menguji koneksi USB. Sketsa ketiga proyek sama. Saat berganti proyek di robot yang sama, tutup program sebelumnya lalu ikuti bagian D dari folder ini.
+
 ## Coba dari folder ini
 
 Gunakan Python 3.12 dan jalankan dari folder proyek. Pengujian pertama memuat model di CPU dan memeriksa respons pada gambar kosong. Tidak ada foto yang dikirim ke server.
