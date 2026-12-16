@@ -1,0 +1,152 @@
+split,id,anotasi,deteksi,kode_onnx,kode_pt,tunggal_tepat
+val,fd_0003,Face-Right,Face-Right 93%,3,3,1
+val,fd_0006,Face-Right,Satu wajah saja,0,0,0
+val,fd_0012,Face-down,Face-Right 33% / ragu,0,0,0
+val,fd_0024,Face-Left,Face-Left 92%,2,2,1
+val,fd_0028,Face-Left,Face-Right 89%,3,3,0
+val,fd_0031,Face-Left,Satu wajah saja,0,0,0
+val,fd_0036,Face-Left,Face-Right 70%,3,3,0
+val,fd_0051,Face-Straight,Face-Straight 78%,0,0,1
+val,fd_0052,Face-Right,Satu wajah saja,0,0,0
+val,fd_0058,Face-Right,Face-Right 88%,3,3,1
+val,fd_0061,Face-Right,Satu wajah saja,0,0,0
+val,fd_0079,Face-Left,Face-Left 81%,2,2,1
+val,fd_0089,Face-Straight,Satu wajah saja,0,0,0
+val,fd_0110,Face-Straight,Satu wajah saja,0,0,0
+val,fd_0116,Face-Straight,Face-down 58% / ragu,0,0,0
+val,fd_0118,Face-Straight,Face-Straight 90%,0,0,1
+val,fd_0121,Face-Right,Face-Left 77%,2,2,0
+val,fd_0122,Face-down,Face-Left 41% / ragu,0,0,0
+val,fd_0123,Face-Left,Face-Right 93%,3,3,0
+val,fd_0128,Face-Straight,Face-Right 44% / ragu,0,0,0
+val,fd_0132,Face-Straight,Satu wajah saja,0,0,0
+val,fd_0135,Face-Straight,Face-Straight 76%,0,0,1
+val,fd_0140,Face-Right,Face-Right 88%,3,3,1
+val,fd_0145,Face-Straight,Face-Straight 75%,0,0,1
+val,fd_0150,Face-Straight,Satu wajah saja,0,0,0
+val,fd_0156,Face-Straight,Face-Straight 26% / ragu,0,0,0
+val,fd_0158,Face-Straight,Face-Straight 80%,0,0,1
+val,fd_0168,Face-Straight,Face-Right 54% / ragu,0,0,0
+val,fd_0172,Face-Left,Face-Left 83%,2,2,1
+val,fd_0180,Face-Straight,Satu wajah saja,0,0,0
+val,fd_0182,Face-Right,Face-Left 96%,2,2,0
+val,fd_0185,Face-Left,Face-Left 86%,2,2,1
+val,fd_0187,Face-Right,Satu wajah saja,0,0,0
+val,fd_0195,Face-Right,Face-Right 91%,3,3,1
+val,fd_0226,Face-Straight,Satu wajah saja,0,0,0
+val,fd_0230,Face-Left,Face-Left 87%,2,2,1
+val,fd_0233,Face-Right,Face-Straight 58% / ragu,0,0,0
+val,fd_0244,Face-Right,Face-up 30% / ragu,0,0,0
+val,fd_0245,Face-Left,Face-Left 83%,2,2,1
+val,fd_0250,Face-Right,Satu wajah saja,0,0,0
+val,fd_0254,Face-Right,Face-Right 62% / ragu,0,0,0
+val,fd_0259,Face-Straight,Face-Right 39% / ragu,0,0,0
+val,fd_0261,Face-Left,Satu wajah saja,0,0,0
+val,fd_0264,Face-Right,Satu wajah saja,0,0,0
+val,fd_0273,Face-Left,Satu wajah saja,0,0,0
+val,fd_0277,Face-Right,Face-Right 84%,3,3,1
+val,fd_0309,Face-down,Face-Straight 83%,0,0,0
+val,fd_0337,Face-Left,Face-Right 61% / ragu,0,0,0
+val,fd_0340,Face-down,Face-down 83%,4,4,1
+val,fd_0342,Face-down,Face-down 77%,4,4,1
+val,fd_0345,Face-down,Face-down 82%,4,4,0
+val,fd_0347,Face-down,Face-down 94%,4,4,1
+val,fd_0350,Face-down,Face-down 56% / ragu,0,0,0
+val,fd_0355,Face-Left,Satu wajah saja,0,0,0
+val,fd_0365,Face-down,Face-down 26% / ragu,0,0,0
+val,fd_0372,Face-up,Face-up 94%,1,1,1
+val,fd_0383,Face-up,Face-up 77%,1,1,1
+val,fd_0392,Face-up,Face-up 97%,1,1,1
+val,fd_0393,Face-up,Satu wajah saja,0,0,0
+val,fd_0403,Face-down,Satu wajah saja,0,0,0
+val,fd_0408,Face-up,Satu wajah saja,0,0,0
+val,fd_0430,Face-down,Face-down 79%,4,4,1
+val,fd_0431,Face-down,Face-down 46% / ragu,0,0,0
+val,fd_0440,Face-up,Face-up 58% / ragu,0,0,0
+val,fd_0444,Face-up,Face-up 89%,1,1,1
+val,fd_0463,Face-up,Face-up 82%,1,1,1
+val,fd_0466,Face-up,Face-up 69%,1,1,1
+val,fd_0468,Face-up,Face-up 80%,1,1,1
+val,fd_0475,Face-down,Satu wajah saja,0,0,0
+val,fd_0477,Face-up,Face-up 95%,1,1,1
+val,fd_0482,Face-up,Face-up 96%,1,1,1
+val,fd_0486,Face-up,Face-up 75%,1,1,1
+val,fd_0490,Face-up,Satu wajah saja,0,0,0
+val,fd_0502,Face-down,Face-down 42% / ragu,0,0,0
+val,fd_0505,Face-down,Face-down 44% / ragu,0,0,0
+test,fd_0002,Face-up,Face-up 83%,1,1,1
+test,fd_0023,Face-Right,Face-Right 92%,3,3,1
+test,fd_0034,Face-Right,Satu wajah saja,0,0,0
+test,fd_0045,Face-Left,Face-Left 94%,2,2,1
+test,fd_0054,Face-Straight,Face-up 82%,1,1,0
+test,fd_0071,Face-Straight,Satu wajah saja,0,0,0
+test,fd_0076,Face-Left,Satu wajah saja,0,0,0
+test,fd_0077,Face-Straight,Face-Straight 52% / ragu,0,0,0
+test,fd_0080,Face-Straight,Satu wajah saja,0,0,0
+test,fd_0084,Face-Right,Face-Right 93%,3,3,1
+test,fd_0092,Face-Left,Satu wajah saja,0,0,0
+test,fd_0098,Face-Straight,Face-Straight 78%,0,0,1
+test,fd_0101,Face-Straight,Face-Straight 73%,0,0,1
+test,fd_0102,Face-Straight,Face-down 71%,4,4,0
+test,fd_0111,Face-Right|Face-Left|Face-Straight,Face-Right 66%,3,3,0
+test,fd_0112,Face-Straight,Face-Straight 87%,0,0,1
+test,fd_0126,Face-Straight,Satu wajah saja,0,0,0
+test,fd_0136,Face-Straight,Satu wajah saja,0,0,0
+test,fd_0137,Face-Left,Face-Left 91%,2,2,1
+test,fd_0148,Face-Straight,Face-Straight 91%,0,0,1
+test,fd_0152,Face-Straight,Face-Straight 42% / ragu,0,0,0
+test,fd_0165,Face-Straight,Satu wajah saja,0,0,0
+test,fd_0179,Face-Straight,Face-Straight 56% / ragu,0,0,0
+test,fd_0181,Face-Right,Face-Right 83%,3,3,1
+test,fd_0186,Face-Straight,Face-Straight 46% / ragu,0,0,0
+test,fd_0189,Face-Left,Face-Right 76%,3,3,0
+test,fd_0191,Face-Left,Face-Right 76%,3,3,0
+test,fd_0199,Face-Left,Face-Left 88%,2,2,1
+test,fd_0204,Face-Right,Satu wajah saja,0,0,0
+test,fd_0206,Face-Left,Satu wajah saja,0,0,0
+test,fd_0210,Face-Left,Satu wajah saja,0,0,0
+test,fd_0215,Face-Left,Face-Left 87%,2,2,1
+test,fd_0222,Face-Right,Face-down 74%,4,4,0
+test,fd_0223,Face-down,Hadap kamera,0,0,0
+test,fd_0224,Face-Right,Face-down 27% / ragu,0,0,0
+test,fd_0228,Face-Right,Face-Straight 32% / ragu,0,0,0
+test,fd_0234,Face-Left,Satu wajah saja,0,0,0
+test,fd_0243,Face-Right,Satu wajah saja,0,0,0
+test,fd_0246,Face-Right,Face-Right 80%,3,3,0
+test,fd_0248,Face-Left,Face-Right 73%,3,3,0
+test,fd_0256,Face-Right,Face-Straight 28% / ragu,0,0,0
+test,fd_0266,Face-up,Face-Straight 75%,0,0,0
+test,fd_0278,Face-Right,Face-Right 84%,3,3,1
+test,fd_0281,Face-Left,Face-Left 92%,2,2,1
+test,fd_0284,Face-Right,Face-Right 88%,3,3,1
+test,fd_0306,Face-up,Satu wajah saja,0,0,0
+test,fd_0307,Face-Left,Satu wajah saja,0,0,0
+test,fd_0310,Face-Left,Face-Left 87%,2,2,1
+test,fd_0315,Face-Left,Face-Left 77%,2,2,1
+test,fd_0318,Face-Straight,Face-Straight 78%,0,0,1
+test,fd_0324,Face-up,Face-Left 67%,2,2,0
+test,fd_0327,Face-down,Face-down 41% / ragu,0,0,0
+test,fd_0338,Face-down,Face-down 87%,4,4,0
+test,fd_0343,Face-down,Face-down 96%,4,4,1
+test,fd_0371,Face-down,Face-Left 44% / ragu,0,0,0
+test,fd_0375,Face-up,Face-up 31% / ragu,0,0,0
+test,fd_0386,Face-up,Face-up 89%,1,1,1
+test,fd_0394,Face-up,Face-up 90%,1,1,1
+test,fd_0395,Face-up,Face-up 88%,1,1,0
+test,fd_0399,Face-down,Face-down 67%,4,4,1
+test,fd_0402,Face-down,Satu wajah saja,0,0,0
+test,fd_0404,Face-down,Face-down 81%,4,4,1
+test,fd_0407,Face-up,Face-up 42% / ragu,0,0,0
+test,fd_0411,Face-up,Face-up 84%,1,1,1
+test,fd_0412,Face-up,Face-up 94%,1,1,1
+test,fd_0415,Face-down,Satu wajah saja,0,0,0
+test,fd_0416,Face-up,Face-up 47% / ragu,0,0,0
+test,fd_0419,Face-up,Face-up 74%,1,1,1
+test,fd_0423,Face-up,Face-up 84%,1,1,1
+test,fd_0434,Face-up,Face-up 98%,1,1,1
+test,fd_0452,Face-up,Satu wajah saja,0,0,0
+test,fd_0453,Face-down,Face-down 69%,4,4,1
+test,fd_0472,Face-up,Face-up 69%,1,1,1
+test,fd_0473,Face-down,Face-down 83%,4,4,1
+test,fd_0476,Face-down,Satu wajah saja,0,0,0
+test,fd_0478,Face-down,Satu wajah saja,0,0,0

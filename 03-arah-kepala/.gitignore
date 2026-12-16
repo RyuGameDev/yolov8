@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.yolo/
+*.cache
+*.zip
+*.pt
+*.onnx
+!/model/best.onnx
+!/model/best.json
+/model/asal.txt
+/runs/
+/contoh_hasil/
+/bukti/
+/dataset/
+.env*

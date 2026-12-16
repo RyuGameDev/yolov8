@@ -1,0 +1,13 @@
+{
+  "imgsz": 256,
+  "names": [
+    "Down",
+    "Left",
+    "Right",
+    "Stop",
+    "Thumbs Down",
+    "Thumbs up",
+    "Up"
+  ],
+  "rapikan": true
+}

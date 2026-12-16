@@ -1,0 +1,34 @@
+{
+  "arsip": "3ffc00929c34b1eba7e9dbad5c09ae3f5b63b2710bad7c5cc3f65b564a54db98",
+  "sumber": 504,
+  "duplikat": 1,
+  "split": "kelompok_asal_seed42",
+  "gambar": {
+    "train": 355,
+    "test": 76,
+    "valid": 75
+  },
+  "anotasi": {
+    "train": {
+      "Face-down": 67,
+      "Face-Right": 70,
+      "Face-Left": 69,
+      "Face-up": 69,
+      "Face-Straight": 81
+    },
+    "test": {
+      "Face-up": 17,
+      "Face-Right": 14,
+      "Face-Left": 17,
+      "Face-Straight": 17,
+      "Face-down": 13
+    },
+    "valid": {
+      "Face-Right": 16,
+      "Face-down": 15,
+      "Face-Left": 14,
+      "Face-Straight": 16,
+      "Face-up": 14
+    }
+  }
+}

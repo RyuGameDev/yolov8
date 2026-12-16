@@ -1,0 +1,15 @@
+model,split,imgsz,conf,kelas,objek,cocok,prediksi,recall,precision,tunggal,tunggal_tepat
+awal/best.onnx,val,256,0.65,Down,27,10,10,0.3704,1.0,3,2
+awal/best.onnx,val,256,0.65,Left,9,3,3,0.3333,1.0,9,0
+awal/best.onnx,val,256,0.65,Right,12,9,10,0.75,0.9,12,8
+awal/best.onnx,val,256,0.65,Stop,24,22,22,0.9167,1.0,18,16
+awal/best.onnx,val,256,0.65,Thumbs Down,27,8,10,0.2963,0.8,15,5
+awal/best.onnx,val,256,0.65,Thumbs up,57,38,49,0.6667,0.7755,27,12
+awal/best.onnx,val,256,0.65,Up,36,15,15,0.4167,1.0,18,7
+model/best.onnx,val,256,0.65,Down,27,11,12,0.4074,0.9167,3,3
+model/best.onnx,val,256,0.65,Left,9,4,6,0.4444,0.6667,9,0
+model/best.onnx,val,256,0.65,Right,12,9,13,0.75,0.6923,12,6
+model/best.onnx,val,256,0.65,Stop,24,20,21,0.8333,0.9524,18,13
+model/best.onnx,val,256,0.65,Thumbs Down,27,15,16,0.5556,0.9375,15,9
+model/best.onnx,val,256,0.65,Thumbs up,57,33,40,0.5789,0.825,27,10
+model/best.onnx,val,256,0.65,Up,36,24,25,0.6667,0.96,18,9

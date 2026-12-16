@@ -1,0 +1,5 @@
+imgsz,conf,split,gambar,objek,prediksi,cocok,precision,recall,f1,tunggal,tunggal_tepat,usulan_gerak_salah,median_ms
+256,0.25,test,76,78,100,55,0.55,0.7051,0.618,75,39,9,67.25
+256,0.45,test,76,78,81,49,0.6049,0.6282,0.6164,75,35,7,67.25
+256,0.55,test,76,78,69,44,0.6377,0.5641,0.5986,75,32,7,67.25
+256,0.65,test,76,78,62,40,0.6452,0.5128,0.5714,75,31,7,67.25

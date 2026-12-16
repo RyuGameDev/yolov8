@@ -1,0 +1,295 @@
+model,split,id,anotasi,jumlah_kotak,hasil,kode,tunggal_tepat
+awal/best.onnx,test,hg_0022,Up|Up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0023,Up|Up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0024,Up|Up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0040,Right,1,Right 37% / ragu,0,0
+awal/best.onnx,test,hg_0041,Right,1,Left 39% / ragu,0,0
+awal/best.onnx,test,hg_0042,Right,1,Right 29% / ragu,0,0
+awal/best.onnx,test,hg_0109,Right,1,Right 89%,3,1
+awal/best.onnx,test,hg_0110,Right,1,Right 89%,3,1
+awal/best.onnx,test,hg_0111,Right,1,Right 94%,3,1
+awal/best.onnx,test,hg_0127,Left,1,Up 70%,0,0
+awal/best.onnx,test,hg_0128,Left,1,Left 68%,2,1
+awal/best.onnx,test,hg_0129,Left,1,Left 73%,2,1
+awal/best.onnx,test,hg_0130,Thumbs up,2,Satu tangan saja,0,0
+awal/best.onnx,test,hg_0131,Thumbs up,2,Satu tangan saja,0,0
+awal/best.onnx,test,hg_0132,Thumbs up,2,Satu tangan saja,0,0
+awal/best.onnx,test,hg_0154,Left,1,Left 36% / ragu,0,0
+awal/best.onnx,test,hg_0155,Left,1,Left 74%,2,1
+awal/best.onnx,test,hg_0156,Left,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_0277,Thumbs Down|Thumbs Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0278,Thumbs Down|Thumbs Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0279,Thumbs Down|Thumbs Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0292,Thumbs up,1,Thumbs up 50% / ragu,0,0
+awal/best.onnx,test,hg_0293,Thumbs up,1,Thumbs up 92%,1,1
+awal/best.onnx,test,hg_0294,Thumbs up,1,Thumbs up 41% / ragu,0,0
+awal/best.onnx,test,hg_0298,Thumbs up,2,Satu tangan saja,0,0
+awal/best.onnx,test,hg_0299,Thumbs up,1,Thumbs up 80%,1,1
+awal/best.onnx,test,hg_0300,Thumbs up,1,Thumbs up 68%,1,1
+awal/best.onnx,test,hg_0352,Stop,1,Stop 77%,0,1
+awal/best.onnx,test,hg_0353,Stop,1,Stop 71%,0,1
+awal/best.onnx,test,hg_0354,Stop,1,Stop 86%,0,1
+awal/best.onnx,test,hg_0355,Stop,1,Stop 72%,0,0
+awal/best.onnx,test,hg_0356,Stop,1,Stop 82%,0,1
+awal/best.onnx,test,hg_0357,Stop,1,Stop 86%,0,1
+awal/best.onnx,test,hg_0412,Thumbs up,1,Thumbs up 82%,1,1
+awal/best.onnx,test,hg_0413,Thumbs up,1,Thumbs up 40% / ragu,0,0
+awal/best.onnx,test,hg_0414,Thumbs up,1,Thumbs up 85%,1,1
+awal/best.onnx,test,hg_0484,Left,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_0485,Left,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_0486,Left,1,Thumbs up 41% / ragu,0,0
+awal/best.onnx,test,hg_0532,Right,1,Right 83%,3,1
+awal/best.onnx,test,hg_0533,Right,1,Right 82%,3,1
+awal/best.onnx,test,hg_0534,Right,1,Right 77%,3,1
+awal/best.onnx,test,hg_0535,Up|Up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0536,Up|Up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0537,Up|Up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0553,Up|Up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0554,Down,2,Satu tangan saja,0,0
+awal/best.onnx,test,hg_0555,Down,2,Satu tangan saja,0,0
+awal/best.onnx,test,hg_0556,Down,1,Thumbs up 27% / ragu,0,0
+awal/best.onnx,test,hg_0557,Up|Up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0558,Up|Up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0685,Down|Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0686,Down|Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0687,Down|Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0688,Up,1,Thumbs up 28% / ragu,0,0
+awal/best.onnx,test,hg_0689,Up,1,Thumbs up 49% / ragu,0,0
+awal/best.onnx,test,hg_0690,Up,1,Thumbs up 48% / ragu,0,0
+awal/best.onnx,test,hg_0739,Down|Down,1,Right 47% / ragu,0,
+awal/best.onnx,test,hg_0740,Down|Down,3,Satu tangan saja,0,
+awal/best.onnx,test,hg_0741,Down|Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_0790,Thumbs up,1,Thumbs up 79%,1,1
+awal/best.onnx,test,hg_0791,Up,1,Up 30% / ragu,0,0
+awal/best.onnx,test,hg_0792,Up,1,Up 25% / ragu,0,0
+awal/best.onnx,test,hg_0793,Thumbs up,2,Satu tangan saja,0,0
+awal/best.onnx,test,hg_0794,Thumbs up,1,Thumbs up 68%,1,1
+awal/best.onnx,test,hg_0795,Up,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_0940,Right,1,Right 96%,3,1
+awal/best.onnx,test,hg_0941,Right,1,Right 33% / ragu,0,0
+awal/best.onnx,test,hg_0942,Right,1,Right 99%,3,1
+awal/best.onnx,test,hg_0964,Up,1,Thumbs up 68%,1,0
+awal/best.onnx,test,hg_0965,Up,1,Thumbs up 77%,1,0
+awal/best.onnx,test,hg_0966,Up,1,Thumbs up 63% / ragu,0,0
+awal/best.onnx,test,hg_0985,Right,1,Right 68%,3,1
+awal/best.onnx,test,hg_0986,Right,1,Right 45% / ragu,0,0
+awal/best.onnx,test,hg_0987,Right,1,Right 56% / ragu,0,0
+awal/best.onnx,test,hg_1006,Up,1,Up 59% / ragu,0,0
+awal/best.onnx,test,hg_1007,Up,1,Up 67%,0,1
+awal/best.onnx,test,hg_1008,Up,1,Up 61% / ragu,0,0
+awal/best.onnx,test,hg_1018,Up,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_1019,Up,1,Thumbs up 32% / ragu,0,0
+awal/best.onnx,test,hg_1020,Up,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_1027,Down|Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1028,Down|Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1029,Down|Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1030,Thumbs up,3,Satu tangan saja,0,0
+awal/best.onnx,test,hg_1031,Thumbs up,1,Thumbs up 81%,1,1
+awal/best.onnx,test,hg_1032,Thumbs up,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_1048,Down,1,Down 29% / ragu,0,0
+awal/best.onnx,test,hg_1049,Down,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_1050,Down,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_1099,Left,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_1100,Thumbs up|Thumbs up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1101,Thumbs up|Thumbs up,1,Thumbs up 55% / ragu,0,
+awal/best.onnx,test,hg_1102,Thumbs up|Thumbs up,1,Up 25% / ragu,0,
+awal/best.onnx,test,hg_1103,Left,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_1104,Left,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_1162,Thumbs up,2,Satu tangan saja,0,0
+awal/best.onnx,test,hg_1163,Thumbs up,1,Thumbs up 51% / ragu,0,0
+awal/best.onnx,test,hg_1164,Thumbs up,1,Thumbs up 60% / ragu,0,0
+awal/best.onnx,test,hg_1204,Thumbs up,1,Thumbs up 43% / ragu,0,0
+awal/best.onnx,test,hg_1205,Thumbs up,1,Thumbs up 49% / ragu,0,0
+awal/best.onnx,test,hg_1206,Thumbs up,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_1237,Thumbs up|Thumbs up|Thumbs up|Thumbs up,0,Tunjukkan tangan,0,
+awal/best.onnx,test,hg_1238,Thumbs up|Thumbs up|Thumbs up|Thumbs up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1239,Thumbs up|Thumbs up|Thumbs up|Thumbs up,1,Thumbs up 35% / ragu,0,
+awal/best.onnx,test,hg_1264,Thumbs up,2,Satu tangan saja,0,0
+awal/best.onnx,test,hg_1265,Thumbs up,1,Thumbs up 50% / ragu,0,0
+awal/best.onnx,test,hg_1266,Thumbs up,1,Thumbs up 67%,1,1
+awal/best.onnx,test,hg_1276,Thumbs Down|Thumbs Down,1,Left 43% / ragu,0,
+awal/best.onnx,test,hg_1277,Thumbs Down|Thumbs Down,1,Right 30% / ragu,0,
+awal/best.onnx,test,hg_1278,Thumbs Down|Thumbs Down,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1279,Stop,1,Stop 81%,0,1
+awal/best.onnx,test,hg_1280,Stop,1,Stop 82%,0,1
+awal/best.onnx,test,hg_1281,Stop,1,Stop 78%,0,1
+awal/best.onnx,test,hg_1282,Thumbs up,1,Thumbs up 85%,1,1
+awal/best.onnx,test,hg_1283,Thumbs up,1,Thumbs up 86%,1,1
+awal/best.onnx,test,hg_1284,Thumbs up,1,Thumbs up 86%,1,1
+awal/best.onnx,test,hg_1285,Thumbs Down|Thumbs up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1286,Thumbs Down|Thumbs up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1287,Thumbs Down|Thumbs up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1312,Thumbs up,0,Tunjukkan tangan,0,0
+awal/best.onnx,test,hg_1313,Thumbs up,2,Satu tangan saja,0,0
+awal/best.onnx,test,hg_1314,Thumbs up,1,Thumbs up 69%,1,0
+awal/best.onnx,test,hg_1336,Thumbs Down|Thumbs Down,0,Tunjukkan tangan,0,
+awal/best.onnx,test,hg_1337,Thumbs Down|Thumbs Down,1,Right 37% / ragu,0,
+awal/best.onnx,test,hg_1338,Thumbs Down|Thumbs Down,1,Down 28% / ragu,0,
+awal/best.onnx,test,hg_1360,Thumbs up|Thumbs up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1361,Thumbs up|Thumbs up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1362,Thumbs up|Thumbs up,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1390,Thumbs up,1,Thumbs up 73%,1,1
+awal/best.onnx,test,hg_1391,Thumbs up,1,Thumbs up 84%,1,1
+awal/best.onnx,test,hg_1392,Thumbs up,1,Thumbs up 71%,1,1
+awal/best.onnx,test,hg_1405,Thumbs up,1,Thumbs up 52% / ragu,0,0
+awal/best.onnx,test,hg_1406,Thumbs up,1,Thumbs up 71%,1,1
+awal/best.onnx,test,hg_1407,Thumbs up,1,Thumbs up 47% / ragu,0,0
+awal/best.onnx,test,hg_1414,Stop|Stop,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1415,Stop|Stop,1,Stop 78%,0,
+awal/best.onnx,test,hg_1416,Stop|Stop,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1441,Thumbs up,1,Thumbs up 69%,1,1
+awal/best.onnx,test,hg_1442,Thumbs up,1,Thumbs up 74%,1,1
+awal/best.onnx,test,hg_1443,Thumbs up,1,Thumbs up 77%,1,1
+awal/best.onnx,test,hg_1447,Stop|Stop,0,Tunjukkan tangan,0,
+awal/best.onnx,test,hg_1448,Stop|Stop,2,Satu tangan saja,0,
+awal/best.onnx,test,hg_1449,Stop|Stop,1,Thumbs up 30% / ragu,0,
+awal/best.onnx,test,hg_1450,Thumbs up,1,Thumbs up 68%,1,1
+awal/best.onnx,test,hg_1451,Thumbs up,1,Thumbs up 74%,1,1
+awal/best.onnx,test,hg_1452,Thumbs up,1,Thumbs up 65% / ragu,0,0
+model/best.onnx,test,hg_0022,Up|Up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0023,Up|Up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0024,Up|Up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0040,Right,1,Right 48% / ragu,0,0
+model/best.onnx,test,hg_0041,Right,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_0042,Right,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_0109,Right,1,Right 88%,3,1
+model/best.onnx,test,hg_0110,Right,1,Right 88%,3,1
+model/best.onnx,test,hg_0111,Right,1,Right 90%,3,1
+model/best.onnx,test,hg_0127,Left,1,Up 63% / ragu,0,0
+model/best.onnx,test,hg_0128,Left,1,Left 80%,2,1
+model/best.onnx,test,hg_0129,Left,1,Left 80%,2,1
+model/best.onnx,test,hg_0130,Thumbs up,3,Satu tangan saja,0,0
+model/best.onnx,test,hg_0131,Thumbs up,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_0132,Thumbs up,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_0154,Left,1,Left 84%,2,1
+model/best.onnx,test,hg_0155,Left,1,Left 89%,2,1
+model/best.onnx,test,hg_0156,Left,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_0277,Thumbs Down|Thumbs Down,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0278,Thumbs Down|Thumbs Down,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0279,Thumbs Down|Thumbs Down,3,Satu tangan saja,0,
+model/best.onnx,test,hg_0292,Thumbs up,1,Thumbs up 67%,1,1
+model/best.onnx,test,hg_0293,Thumbs up,1,Thumbs up 90%,1,1
+model/best.onnx,test,hg_0294,Thumbs up,1,Thumbs up 81%,1,1
+model/best.onnx,test,hg_0298,Thumbs up,1,Thumbs up 59% / ragu,0,0
+model/best.onnx,test,hg_0299,Thumbs up,1,Thumbs up 75%,1,1
+model/best.onnx,test,hg_0300,Thumbs up,1,Thumbs up 48% / ragu,0,0
+model/best.onnx,test,hg_0352,Stop,1,Stop 78%,0,1
+model/best.onnx,test,hg_0353,Stop,1,Stop 79%,0,1
+model/best.onnx,test,hg_0354,Stop,1,Stop 85%,0,1
+model/best.onnx,test,hg_0355,Stop,1,Stop 82%,0,1
+model/best.onnx,test,hg_0356,Stop,1,Stop 84%,0,1
+model/best.onnx,test,hg_0357,Stop,1,Stop 86%,0,1
+model/best.onnx,test,hg_0412,Thumbs up,1,Thumbs up 85%,1,1
+model/best.onnx,test,hg_0413,Thumbs up,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_0414,Thumbs up,1,Thumbs up 83%,1,1
+model/best.onnx,test,hg_0484,Left,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_0485,Left,1,Left 51% / ragu,0,0
+model/best.onnx,test,hg_0486,Left,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_0532,Right,1,Right 74%,3,1
+model/best.onnx,test,hg_0533,Right,1,Right 77%,3,1
+model/best.onnx,test,hg_0534,Right,1,Right 76%,3,1
+model/best.onnx,test,hg_0535,Up|Up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0536,Up|Up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0537,Up|Up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0553,Up|Up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0554,Down,1,Thumbs up 41% / ragu,0,0
+model/best.onnx,test,hg_0555,Down,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_0556,Down,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_0557,Up|Up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0558,Up|Up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0685,Down|Down,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0686,Down|Down,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0687,Down|Down,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0688,Up,1,Up 56% / ragu,0,0
+model/best.onnx,test,hg_0689,Up,1,Up 81%,0,1
+model/best.onnx,test,hg_0690,Up,1,Up 76%,0,1
+model/best.onnx,test,hg_0739,Down|Down,0,Tunjukkan tangan,0,
+model/best.onnx,test,hg_0740,Down|Down,3,Satu tangan saja,0,
+model/best.onnx,test,hg_0741,Down|Down,2,Satu tangan saja,0,
+model/best.onnx,test,hg_0790,Thumbs up,1,Thumbs up 72%,1,1
+model/best.onnx,test,hg_0791,Up,1,Left 32% / ragu,0,0
+model/best.onnx,test,hg_0792,Up,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_0793,Thumbs up,1,Left 32% / ragu,0,0
+model/best.onnx,test,hg_0794,Thumbs up,1,Thumbs up 60% / ragu,0,0
+model/best.onnx,test,hg_0795,Up,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_0940,Right,1,Right 89%,3,1
+model/best.onnx,test,hg_0941,Right,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_0942,Right,1,Right 98%,3,1
+model/best.onnx,test,hg_0964,Up,1,Thumbs up 63% / ragu,0,0
+model/best.onnx,test,hg_0965,Up,1,Thumbs up 72%,1,0
+model/best.onnx,test,hg_0966,Up,1,Thumbs up 71%,1,0
+model/best.onnx,test,hg_0985,Right,1,Right 75%,3,1
+model/best.onnx,test,hg_0986,Right,1,Right 50% / ragu,0,0
+model/best.onnx,test,hg_0987,Right,1,Right 62% / ragu,0,0
+model/best.onnx,test,hg_1006,Up,1,Up 71%,0,1
+model/best.onnx,test,hg_1007,Up,1,Up 82%,0,1
+model/best.onnx,test,hg_1008,Up,1,Up 77%,0,1
+model/best.onnx,test,hg_1018,Up,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_1019,Up,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_1020,Up,1,Up 33% / ragu,0,0
+model/best.onnx,test,hg_1027,Down|Down,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1028,Down|Down,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1029,Down|Down,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1030,Thumbs up,1,Thumbs up 85%,1,1
+model/best.onnx,test,hg_1031,Thumbs up,1,Thumbs up 75%,1,1
+model/best.onnx,test,hg_1032,Thumbs up,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_1048,Down,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_1049,Down,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_1050,Down,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_1099,Left,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_1100,Thumbs up|Thumbs up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1101,Thumbs up|Thumbs up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1102,Thumbs up|Thumbs up,1,Up 36% / ragu,0,
+model/best.onnx,test,hg_1103,Left,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_1104,Left,1,Left 47% / ragu,0,0
+model/best.onnx,test,hg_1162,Thumbs up,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_1163,Thumbs up,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_1164,Thumbs up,1,Thumbs up 67%,1,1
+model/best.onnx,test,hg_1204,Thumbs up,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_1205,Thumbs up,3,Satu tangan saja,0,0
+model/best.onnx,test,hg_1206,Thumbs up,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_1237,Thumbs up|Thumbs up|Thumbs up|Thumbs up,0,Tunjukkan tangan,0,
+model/best.onnx,test,hg_1238,Thumbs up|Thumbs up|Thumbs up|Thumbs up,3,Satu tangan saja,0,
+model/best.onnx,test,hg_1239,Thumbs up|Thumbs up|Thumbs up|Thumbs up,0,Tunjukkan tangan,0,
+model/best.onnx,test,hg_1264,Thumbs up,1,Thumbs up 63% / ragu,0,0
+model/best.onnx,test,hg_1265,Thumbs up,1,Thumbs up 68%,1,1
+model/best.onnx,test,hg_1266,Thumbs up,1,Thumbs up 69%,1,1
+model/best.onnx,test,hg_1276,Thumbs Down|Thumbs Down,1,Left 35% / ragu,0,
+model/best.onnx,test,hg_1277,Thumbs Down|Thumbs Down,0,Tunjukkan tangan,0,
+model/best.onnx,test,hg_1278,Thumbs Down|Thumbs Down,1,Right 29% / ragu,0,
+model/best.onnx,test,hg_1279,Stop,1,Stop 73%,0,1
+model/best.onnx,test,hg_1280,Stop,1,Stop 74%,0,1
+model/best.onnx,test,hg_1281,Stop,1,Stop 73%,0,1
+model/best.onnx,test,hg_1282,Thumbs up,1,Thumbs up 79%,1,1
+model/best.onnx,test,hg_1283,Thumbs up,1,Thumbs up 81%,1,1
+model/best.onnx,test,hg_1284,Thumbs up,1,Thumbs up 82%,1,1
+model/best.onnx,test,hg_1285,Thumbs Down|Thumbs up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1286,Thumbs Down|Thumbs up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1287,Thumbs Down|Thumbs up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1312,Thumbs up,0,Tunjukkan tangan,0,0
+model/best.onnx,test,hg_1313,Thumbs up,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_1314,Thumbs up,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_1336,Thumbs Down|Thumbs Down,0,Tunjukkan tangan,0,
+model/best.onnx,test,hg_1337,Thumbs Down|Thumbs Down,1,Right 38% / ragu,0,
+model/best.onnx,test,hg_1338,Thumbs Down|Thumbs Down,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1360,Thumbs up|Thumbs up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1361,Thumbs up|Thumbs up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1362,Thumbs up|Thumbs up,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1390,Thumbs up,1,Thumbs up 67%,1,1
+model/best.onnx,test,hg_1391,Thumbs up,1,Thumbs up 75%,1,1
+model/best.onnx,test,hg_1392,Thumbs up,1,Thumbs up 56% / ragu,0,0
+model/best.onnx,test,hg_1405,Thumbs up,1,Thumbs up 56% / ragu,0,0
+model/best.onnx,test,hg_1406,Thumbs up,1,Thumbs up 70%,1,1
+model/best.onnx,test,hg_1407,Thumbs up,1,Thumbs up 48% / ragu,0,0
+model/best.onnx,test,hg_1414,Stop|Stop,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1415,Stop|Stop,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1416,Stop|Stop,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1441,Thumbs up,1,Thumbs up 58% / ragu,0,0
+model/best.onnx,test,hg_1442,Thumbs up,1,Thumbs up 78%,1,1
+model/best.onnx,test,hg_1443,Thumbs up,1,Thumbs up 77%,1,1
+model/best.onnx,test,hg_1447,Stop|Stop,1,Stop 51% / ragu,0,
+model/best.onnx,test,hg_1448,Stop|Stop,2,Satu tangan saja,0,
+model/best.onnx,test,hg_1449,Stop|Stop,0,Tunjukkan tangan,0,
+model/best.onnx,test,hg_1450,Thumbs up,2,Satu tangan saja,0,0
+model/best.onnx,test,hg_1451,Thumbs up,1,Thumbs up 64% / ragu,0,0
+model/best.onnx,test,hg_1452,Thumbs up,1,Up 30% / ragu,0,0

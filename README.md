@@ -1,0 +1,76 @@
+# Kendali robot BNU dengan YOLOv8n
+
+Tiga proyek Python untuk mengubah hasil deteksi webcam menjadi perintah gerak. Setiap folder berisi program mandiri, bobot ONNX, metadata kelas, pengujian, dan ringkasan hasil. Model berjalan di CPU. Program dimulai dalam mode simulasi.
+
+| Proyek | Apa yang ditunjukkan di depan kamera | Data |
+|---|---|---|
+| [01 · Gestur tangan](01-gestur-tangan/README.md) | Arah telunjuk, telapak tangan, jempol | Hand Gesture v2, 1.467 gambar |
+| [02 · Batu gunting kertas](02-batu-gunting-kertas/README.md) | Kepalan, dua jari membentuk V, telapak | Rock Paper Scissors, 1.585 gambar |
+| [03 · Arah kepala](03-arah-kepala/README.md) | Menoleh, mendongak, menunduk, menghadap lurus | Face Direction v4, 506 gambar unik |
+
+Ketiga model memakai arsitektur YOLOv8n dengan data, bobot, dan perintah berbeda. Hasil evaluasi di folder `hasil/` mengukur prediksi pada gambar diam. Kestabilan webcam dan gerakan robot fisik perlu diuji di tempat praktik.
+
+## Mulai di Windows
+
+Siapkan Python 3.12 x64. Pilih salah satu folder. Contoh berikut menjalankan proyek arah kepala. Instalasi pertama memerlukan internet. Setelah dependensi terpasang, model dalam repo bisa berjalan secara lokal.
+
+```powershell
+git clone https://github.com/RyuGameDev/yolov8.git
+cd yolov8
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r .\03-arah-kepala\requirements-demo.txt
+cd 03-arah-kepala
+.\jalankan.cmd demo.py --model model/best.onnx --cek-model
+.\jalankan.cmd uji.py
+.\jalankan.cmd demo.py --model model/best.onnx
+```
+
+Sesudah pemasangan, klik dua kali `jalankan.cmd` di folder mana pun. Pilih **1** untuk memeriksa model tanpa webcam atau **2** untuk simulasi webcam. Pilihan **3** dan `--contoh` membutuhkan gambar validasi dari dataset lokal. Kamera kedua memakai `--kamera 1`. Di Linux atau macOS jalankan skrip dengan Python langsung setelah memasang `requirements-demo.txt`.
+
+| Tombol | Fungsi |
+|---|---|
+| Z | Perbesar bagian tengah atau kembali ke ukuran normal. Perubahan ini mengunci kontrol motor. |
+| S | Simpan cuplikan ke folder lokal `bukti/`. |
+| Q atau Esc | Keluar. |
+| Spasi | Aktifkan atau kunci kembali kontrol jika port robot sedang terhubung. |
+
+Untuk satu foto lokal, jalankan `python demo.py --model model/best.onnx --gambar "uji.jpg" --simpan` dari folder proyek dengan lingkungan Python yang sudah disiapkan.
+
+## Uji robot BNU
+
+1. Uji semua pose dalam simulasi. Pilih satu pengguna di depan kamera. Satu dari beberapa orang masih bisa terlewat oleh model.
+2. Pastikan firmware sesuai dengan `Robot/Robot.ino`. Periksa port USB, tutup Serial Monitor dan ganjal sasis agar roda bebas berputar. Siapkan pemutus daya.
+3. Masukkan port sebenarnya pada `python demo.py --model model/best.onnx --port COM5`. Komunikasi serial berjalan pada 115200 baud. Status awal **TERKUNCI**.
+4. Klik jendela kamera, lalu tekan **Spasi**. Satu perintah membutuhkan tiga frame konsisten pada skor minimum 0,65. Motor menerima pulsa sekitar 0,25 detik lalu perintah berhenti. Pada proyek 01 dan 02 turunkan tangan sebelum mengulang. Pada proyek 03 hadap lurus hingga muncul **Siap** sebelum setiap perintah.
+5. Kunci kontrol dan keluar sebelum mencabut USB. Firmware bawaan tidak otomatis menghentikan roda bila sambungan terputus. Catat respons fisik yang benar-benar diamati dalam salinan `latihan.csv`.
+
+| Karakter serial | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Perintah | Berhenti | Maju | Belok kiri | Belok kanan | Mundur |
+
+## Pelatihan ulang
+
+Bagian ini opsional. Foto dataset, kredensial, arsip ZIP, lingkungan Python, bobot PyTorch dan folder pelatihan tidak dipublikasikan. Tautan dataset serta petunjuk penyiapan ada di README tiap proyek. Simpan berkas ONNX dan JSON sebelum mengekspor model lain.
+
+Dari folder proyek, pakai lingkungan yang berisi PyTorch. Jika memakai contoh Windows, ganti `python` di bawah dengan `..\.venv\Scripts\python.exe`. Unduh bobot COCO awal YOLOv8n dari [Ultralytics](https://docs.ultralytics.com/models/yolov8/) menjadi `yolov8n.pt` di folder proyek. Alternatifnya, perintah kedua berikut memintanya lewat Ultralytics.
+
+```powershell
+python -m pip install -r requirements.txt
+python -c "from ultralytics import YOLO; YOLO('yolov8n.pt')"
+# Ikuti langkah siapkan.py sesuai proyek, lalu jalankan
+python cek.py
+python latih.py --device cpu --nama latihan_baru
+python ukur.py --split val --ukuran 256 --output hasil_baru
+python -m pip install onnx==1.19.1 onnxslim==0.1.82
+python ekspor.py --imgsz 256
+```
+
+Lihat `CONTEXT.md` masing-masing untuk setelan eksperimen. Proyek 01 versi 2 memiliki tahap latihan lanjutan dan memerlukan opsi ekspor `--rapikan`. Angka pengukuran dalam repositori berasal dari data dan pengaturan yang tercatat. Kamera dan kondisi cahaya lain dapat memberi hasil berbeda.
+
+## Sumber
+
+- [Hand Gesture v2 oleh YOLO](https://universe.roboflow.com/yolo-zxvpk/hand-gesture-r7qgb/dataset/2) dengan pembagian ulang dan tambahan variasi cermin khusus data latih.
+- [Rock Paper Scissors](https://universe.roboflow.com/rock-paper-scissors-2/rock-paper-scissors-bwev7) melalui [versi Xuban](https://huggingface.co/datasets/Xuban/rock-paper-scissors-roboflow).
+- [Face Direction v4 oleh ARUN A](https://universe.roboflow.com/arun-a-bsi3t/face-direction-0qbb1) dengan penghapusan satu duplikat, penamaan ulang, dan pemisahan data.
+
+Sumber dataset mencantumkan [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Model memakai [Ultralytics YOLOv8n](https://github.com/ultralytics/ultralytics) dan menyertakan informasi [lisensi Ultralytics](https://www.ultralytics.com/license). Sketsa robot berasal dari materi praktik BNU Generasi II.

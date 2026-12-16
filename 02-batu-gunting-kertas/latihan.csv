@@ -1,0 +1,6 @@
+nomor,gestur_harapan,perintah_harapan,jarak_cm,cahaya,label_layar,skor,keyakinan_minimum,perintah_layar,gerak_robot_teramati,berhasil,catatan
+1,batu,maju,,,,,0.65,,,,
+2,gunting,kiri,,,,,0.65,,,,
+3,kertas,stop,,,,,0.65,,,,
+4,tanpa tangan,stop,,,,,0.65,,,,
+5,dua tangan,stop,,,,,0.65,,,,

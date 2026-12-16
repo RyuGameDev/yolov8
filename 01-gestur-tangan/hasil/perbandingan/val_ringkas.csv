@@ -1,0 +1,3 @@
+model,split,imgsz,conf,gambar,objek,prediksi,cocok,precision,recall,f1,tunggal,tunggal_tepat,usulan_gerak_salah,usulan_gerak_multiobjek
+awal/best.onnx,val,256,0.65,147,192,119,105,0.8824,0.5469,0.6752,102,50,2,0
+fokus/best.onnx,val,256,0.65,147,192,130,116,0.8923,0.6042,0.7205,102,54,1,1

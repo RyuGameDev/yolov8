@@ -1,0 +1,12 @@
+dataset/valid/images/hg_0538.jpg
+dataset/valid/images/hg_0736.jpg
+dataset/valid/images/hg_0097.jpg
+dataset/valid/images/hg_0916.jpg
+dataset/valid/images/hg_0914.jpg
+dataset/valid/images/hg_1033.jpg
+dataset/valid/images/hg_0392.jpg
+dataset/valid/images/hg_0082.jpg
+dataset/valid/images/hg_0152.jpg
+dataset/valid/images/hg_0153.jpg
+dataset/valid/images/hg_0371.jpg
+dataset/valid/images/hg_0435.jpg

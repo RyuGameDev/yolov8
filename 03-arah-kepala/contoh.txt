@@ -1,0 +1,7 @@
+dataset/valid/images/fd_0024.jpg
+dataset/valid/images/fd_0003.jpg
+dataset/valid/images/fd_0118.jpg
+dataset/valid/images/fd_0347.jpg
+dataset/valid/images/fd_0392.jpg
+dataset/valid/images/fd_0006.jpg
+dataset/valid/images/fd_0012.jpg

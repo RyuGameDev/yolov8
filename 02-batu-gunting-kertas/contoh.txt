@@ -1,0 +1,3 @@
+dataset/images/val/val_016.jpg
+dataset/images/val/val_006.jpg
+dataset/images/val/val_037.jpg

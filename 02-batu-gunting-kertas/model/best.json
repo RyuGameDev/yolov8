@@ -1,0 +1,8 @@
+{
+  "imgsz": 256,
+  "names": [
+    "rock",
+    "paper",
+    "scissors"
+  ]
+}
