@@ -1,0 +1,9 @@
+nomor,isyarat,harapan,jarak_cm,cahaya,angka_terbaca,suara_dari_7,perintah_di_layar,gerak_roda,catatan
+1,5,stop,,,,,,,
+2,1,maju,,,,,,,
+3,2,kiri,,,,,,,
+4,3,kanan,,,,,,,
+5,4,mundur,,,,,,,
+6,tanpa tangan,stop,,,,,,,
+7,dua tangan,stop,,,,,,,
+8,7,stop,,,,,,,

@@ -1,0 +1,13 @@
+/.venv/
+/contoh/
+/contoh_hasil/
+/bukti/
+/hasil_baru/
+/dataset/
+*.zip
+*.npy
+*.npz
+!/model/angka.npz
+!/model/palm_detection_mediapipe_2023feb.onnx
+!/model/handpose_estimation_mediapipe_2023feb.onnx
+__pycache__/

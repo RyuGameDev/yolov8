@@ -1,0 +1,106 @@
+ROBOT BNU   /   04 ISYARAT ANGKA   /   ESP32
+
+Gunakan sketsa Robot/Robot.ino yang sama dengan 01, 02 dan 03.
+Jika robot yang sama masih memakai sketsa itu, langsung ke bagian C.
+Webcam dan pengenalan angka berjalan pada laptop. Sambungkan laptop
+ke ESP32 dengan kabel data USB selama praktik.
+
+A. PERSIAPAN
+
+1. Dari GitHub, pasang lingkungan demo sesuai README.md. Jika sebelumnya
+   memasang dependensi demo di folder utama untuk suit, instalasi itu
+   juga bisa dipakai di sini. Dari paket Windows, ekstrak seluruh ZIP
+   dan pertahankan folder runtime di sebelah folder 04.
+2. Buka jalankan.cmd atau MULAI.cmd di 04. Pilih 5 untuk simulasi
+   webcam terpandu. Peragakan 5, 1, 5, 2, 5, 3, 5, 4. Tunggu tulisan
+   Siap setelah angka 5. Bila ada salah arah, tetap di simulasi.
+3. Instal Arduino IDE dari https://www.arduino.cc/en/software/
+   Di File > Preferences, tambahkan baris berikut ke Additional Boards
+   Manager URLs. Pertahankan URL lain yang sudah ada.
+
+   https://espressif.github.io/arduino-esp32/package_esp32_index.json
+
+4. Di Boards Manager cari "esp32 by Espressif Systems". Pilih versi
+   2.0.17 dan klik Install. Angka ini versi paket ESP32. Sketsa dosen
+   memakai ledcSetup dan ledcAttachPin yang dihapus pada versi 3.0.
+
+B. UPLOAD SATU KALI KE ESP32 ROBOT
+
+1. Letakkan robot di dudukan kokoh sehingga roda bebas dari meja.
+   Siapkan pemutus daya dan matikan suplai motor saat upload.
+   Tutup program Python yang memakai port. Sambungkan USB data ke
+   board ESP32 di robot. Pastikan board yang akan ditulis benar.
+2. Di Arduino IDE buka Robot/Robot.ino dari folder proyek yang sedang
+   dipakai. Sketsa di folder 01, 02, 03 dan 04 sama. Cukup buka satu.
+3. Pilih Tools > Board sesuai model yang tertulis pada board. Untuk
+   ESP32 klasik dengan modul ESP32-WROOM-32, jika model spesifik
+   tidak terdaftar, pilihan generiknya adalah ESP32 Dev Module.
+   Bila label berbeda atau tidak terlihat, cek pilihan board dengan
+   asisten lab sebelum upload.
+4. Di Tools > Port, pilih COM yang muncul ketika board tersambung.
+   Catat nomor COM ini. Nomor port bisa berbeda di setiap laptop.
+5. Klik Verify (centang), lalu Upload (panah kanan). Upload menimpa
+   program sebelumnya pada board itu. Tunggu sampai berhasil.
+
+C. CEK KOMUNIKASI SEBELUM MENGGERAKKAN RODA
+
+Cara singkat di Arduino IDE
+  Buka Serial Monitor, pilih 115200 baud dan No line ending.
+  Tunggu board siap, kirim angka 0. Tunggu teks "Robot Berhenti !!!".
+  Tutup Serial Monitor dan Serial Plotter agar port bebas untuk Python.
+  Hindari mengirim kode gerak secara manual. Sketsa terus mempertahankan
+  keadaan motor terakhir sampai ada perintah lain.
+
+Tes koneksi dari Python
+  Pilihan 4 memeriksa sambungan dengan mengirim kode 0 dan menunggu
+  balasan Robot Berhenti !!! dari firmware dosen. Jika tidak ada balasan
+  yang sesuai, aplikasi menutup port. Biarkan motor terkunci sampai
+  semua label dan target dapat diperagakan dengan benar.
+
+D. UJI ROBOT
+
+1. Tetap gunakan dudukan dengan roda bebas. Pastikan area kosong dan
+   pemutus daya motor mudah dijangkau. Nyalakan suplai sesuai petunjuk lab.
+2. Tutup program lain yang memakai COM. Pilih 4 di menu 04 dan masukkan
+   port robot yang sebenarnya. Bisa juga dari PowerShell di folder 04
+   dengan mengganti COM5 sesuai perangkat.
+
+   .\jalankan.cmd demo.py --port COM5
+
+3. Klik jendela kamera dan tekan Spasi. Saat AKTIF, hadapkan telapak
+   ke kamera dan renggangkan 5 jari sampai muncul Siap. Hanya satu
+   tangan boleh masuk layar. Tahan satu pose selama sekitar satu detik.
+
+   1  Telunjuk                       Maju
+   2  Telunjuk + tengah membentuk V  Belok kiri
+   3  Jempol + telunjuk + tengah     Belok kanan
+   4  Empat jari, lipat jempol       Mundur
+   5  Lima jari terbuka lebar        Diam dan siap lagi
+
+   Setiap gerakan memerlukan minimal tiga frame stabil dan 0,25 detik.
+   Program mengirim satu pulsa sekitar 0,25 detik, lalu STOP (kode 0).
+   Tampilkan 5 lagi sebelum perintah selanjutnya. Jangan mengirim kode
+   serial 5 secara manual karena firmware mengartikannya sebagai gerak.
+
+4. Tekan Spasi sampai TERKUNCI dan Q untuk keluar. Pastikan roda diam,
+   matikan suplai motor, kemudian cabut USB. Jika roda tidak terkendali,
+   putus daya motor. Firmware tidak otomatis berhenti saat kabel terputus.
+   Tombol Z untuk zoom sekaligus mengunci, tombol S menyimpan foto lokal.
+
+E. PEMECAHAN MASALAH
+
+- ledcSetup/ledcAttachPin tidak dikenali. Cek paket esp32 versi 2.0.17
+  dan pastikan board yang dipilih benar.
+- COM tidak muncul. Cek kabel USB data, port USB dan Device Manager
+  bagian Ports (COM & LPT). Cek driver sesuai chip USB pada board.
+- Access denied atau port busy. Tutup Serial Monitor, Serial Plotter,
+  dan program Python lain yang memakai COM yang sama.
+- Robot belum bergerak. Periksa balasan STOP, suplai motor, status AKTIF,
+  pose 5 sebelum perintah dan kestabilan pose berikutnya.
+
+RUJUKAN
+https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html
+https://docs.espressif.com/projects/arduino-esp32/en/latest/migration_guides/2.x_to_3.0.html
+https://github.com/espressif/arduino-esp32/releases/tag/2.0.17
+https://support.arduino.cc/hc/en-us/articles/4733418441116-Upload-a-sketch-in-Arduino-IDE
+https://github.com/RyuGameDev/yolov8
